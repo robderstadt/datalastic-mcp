@@ -604,7 +604,6 @@ This opens a web interface where you can test all tools without needing Claude.
 
 ### Documentation
 - **README.md** - Quick start guide
-- **CLAUDE.md** - Developer documentation
 - **USER_GUIDE.md** - This comprehensive guide
 
 ### Getting Help

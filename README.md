@@ -5,7 +5,6 @@ MCP (Model Context Protocol) server for the Datalastic Marine AIS Data API. This
 **📖 Documentation:**
 - **New Users:** Start with [QUICK_START.md](QUICK_START.md) (5 minutes)
 - **Complete Guide:** See [USER_GUIDE.md](USER_GUIDE.md) (comprehensive)
-- **Developers:** See [CLAUDE.md](CLAUDE.md) (technical details)
 
 ## Features
 
@@ -312,7 +311,6 @@ datalastic-mcp/
 │   └── test_api_client.py   # API client tests (15 tests)
 ├── pyproject.toml
 ├── README.md
-├── CLAUDE.md                # Development guide
 └── datalastic_api_key.txt  # Your API key (gitignored)
 ```
 
@@ -361,12 +359,6 @@ This repository includes several documentation files for different audiences:
   - Feature overview and API endpoints
   - Installation and configuration
   - Tool parameters and examples
-
-- **[CLAUDE.md](CLAUDE.md)** - Developer documentation
-  - Architecture and code structure
-  - Development commands and testing
-  - Cache implementation details
-  - **For developers working on the codebase**
 
 ## Support
 

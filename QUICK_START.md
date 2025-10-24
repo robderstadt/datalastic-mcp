@@ -90,8 +90,6 @@ Add this (replace the path with your actual path):
 
 📖 **[Read the full USER_GUIDE.md](USER_GUIDE.md)** - Comprehensive documentation with examples and troubleshooting
 
-🔧 **For Developers:** See [CLAUDE.md](CLAUDE.md) for architecture details
-
 ---
 
 ## Troubleshooting
