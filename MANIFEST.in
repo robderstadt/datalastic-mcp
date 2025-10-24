@@ -1,0 +1,10 @@
+include README.md
+include LICENSE
+include QUICK_START.md
+include USER_GUIDE.md
+include CLAUDE.md
+include IMPROVEMENTS_ROADMAP.md
+include pyproject.toml
+recursive-include tests *.py
+include install.sh
+include install.bat
