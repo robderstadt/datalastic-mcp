@@ -36,10 +36,10 @@ dev = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/yourusername/datalastic-mcp"
-Documentation = "https://github.com/yourusername/datalastic-mcp#readme"
-Repository = "https://github.com/yourusername/datalastic-mcp"
-"Bug Tracker" = "https://github.com/yourusername/datalastic-mcp/issues"
+Homepage = "https://github.com/robderstadt/datalastic-mcp"
+Documentation = "https://github.com/robderstadt/datalastic-mcp#readme"
+Repository = "https://github.com/robderstadt/datalastic-mcp"
+"Bug Tracker" = "https://github.com/robderstadt/datalastic-mcp/issues"
 
 [project.scripts]
 datalastic-setup = "datalastic_mcp.setup_wizard:main"
