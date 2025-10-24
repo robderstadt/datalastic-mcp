@@ -3,6 +3,12 @@ datalastic_api_key.txt
 test_api.py
 integration_test.py
 
+# Internal documentation (not for public repo)
+CLAUDE.md
+GITHUB_SETUP.md
+IMPROVEMENTS_ROADMAP.md
+PUBLIC_RELEASE_SUMMARY.md
+
 # Python
 __pycache__/
 *.py[cod]
